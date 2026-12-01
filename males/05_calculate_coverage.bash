@@ -42,6 +42,8 @@ samtools depth \
 -aa \
 /gpfs01/home/mbzlld/data/danionella/males/dc${INDIVIDUAL: -1}/bams/$INDIVIDUAL.pass_map_fish_c.bam > ${INDIVIDUAL}_site-level_depth.txt
 
+# calculate the coverage for each contig from the site level coverage information
+awk '{sum[$1] += $3; count[$1]++} END {for (contig in sum) print contig, sum[contig] / count[contig]}' ${INDIVIDUAL}_site-level_depth.txt > ${INDIVIDUAL}_contig-level_depth.txt
 
 # unload software
 conda deactivate
