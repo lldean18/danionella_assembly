@@ -20,7 +20,8 @@ conda activate ntsynt
 
 OUTDIR=/gpfs01/home/mbzlld/data/danionella/males/ntsynt
 PREFIX=ribbon_plot_fishB_vs_males
-ASM1=/gpfs01/home/mbzlld/data/danionella/fish_B/hifiasm_asm1/ONTasm.bp.p_ctg_100kb.fasta
+#ASM1=/gpfs01/home/mbzlld/data/danionella/fish_B/hifiasm_asm1/ONTasm.bp.p_ctg_100kb.fasta
+ASM1=/gpfs01/home/mbzlld/data/danionella/fish_B/masked_sequence.fasta
 ASM2=/share/deepseq/danionella/maleFish/ds1777_1/hifiasm_1/ds1777_1.bp.p_ctg.fasta
 ASM3=/share/deepseq/danionella/maleFish/ds1777_2/hifiasm_1/ds1777_2.bp.p_ctg.fasta
 
